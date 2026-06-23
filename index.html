@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Vikramadithya K — Backend Software Engineer</title>
+<meta name="description" content="Backend software engineer specializing in Java, Spring Boot, and payment systems. 3.7 years building scalable fintech infrastructure." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="grain"></div>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <span class="nav-logo">vikramadithya_k</span>
+    <div class="nav-links">
+      <a href="#experience">experience</a>
+      <a href="#projects">projects</a>
+      <a href="#stack">stack</a>
+      <a href="#contact">contact</a>
+    </div>
+    <a href="#contact" class="nav-cta">$ contact --me</a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="terminal-window" id="bootTerminal">
+        <div class="terminal-bar">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="terminal-title">session — bash</span>
+        </div>
+        <div class="terminal-body" id="terminalBody"></div>
+      </div>
+
+      <div class="hero-text">
+        <p class="eyebrow">// backend software engineer</p>
+        <h1>Vikramadithya<br>Kairevu</h1>
+        <p class="hero-sub">I build the systems banks don't notice are working — until they'd notice if they weren't. 3.7 years in Java, Spring Boot, and the unglamorous machinery behind NEFT, RTGS, IMPS and UPI.</p>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-value">100M<span class="stat-unit">+</span></span>
+            <span class="stat-label">monthly requests served</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">99.99<span class="stat-unit">%</span></span>
+            <span class="stat-label">uptime maintained</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">20→2<span class="stat-unit">min</span></span>
+            <span class="stat-label">EOD batch time cut</span>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">view services →</a>
+          <a href="#contact" class="btn-ghost">get in touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience">
+    <div class="section-inner">
+      <p class="eyebrow">// experience</p>
+      <h2>$ git log --oneline --career</h2>
+
+      <div class="changelog">
+
+        <div class="entry">
+          <div class="entry-meta">
+            <span class="entry-tag tag-current">current</span>
+            <span class="entry-date">Oct 2024 — Present</span>
+          </div>
+          <h3>Software Engineer II <span class="entry-org">@ Oracle Financial Services Software</span></h3>
+          <ul>
+            <li>Engineered high-availability REST APIs on Spring Boot serving <strong>100M+ monthly requests</strong> at <strong>99.99% uptime</strong>, via load-balanced microservices and fault-tolerance mechanisms.</li>
+            <li>Built real-time customer alerting on IBM MQ for production notification delivery at scale.</li>
+            <li>Cut EOD batch processing from <strong>20 minutes to 2 minutes</strong> using Oracle partition-swap techniques.</li>
+            <li>Reduced cheque clearing time from 2–3 days to <strong>under 1 day</strong>, aligning with RBI guidelines.</li>
+            <li>Supported live NEFT, RTGS, and IMPS payment infrastructure — monitored transaction dashboards, resolved production incidents.</li>
+            <li>Delivered onsite go-live support migrating legacy banking systems to Flexcube core banking platform.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-meta">
+            <span class="entry-tag">past</span>
+            <span class="entry-date">Jul 2022 — Oct 2024</span>
+          </div>
+          <h3>Software Engineer <span class="entry-org">@ Oracle Financial Services Software</span></h3>
+          <ul>
+            <li>Raised microservice test coverage to <strong>90%</strong> with JUnit and resolved 30+ SonarQube issues — <strong>10% drop</strong> in production incidents.</li>
+            <li>Built a centralized service unifying multiple loan-creation steps into one streamlined workflow.</li>
+            <li>Resolved EOD architecture bottlenecks for a <strong>10% reduction</strong> in processing time.</li>
+            <li>Contributed to UPI and UPI Lite payment solutions supporting real-time transaction processing.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="section-inner">
+      <p class="eyebrow">// projects</p>
+      <h2>$ docker ps --personal</h2>
+      <p class="section-sub">Things built outside the day job, end to end.</p>
+
+      <div class="services">
+
+        <div class="service-card">
+          <div class="service-head">
+            <span class="status-dot live"></span>
+            <h3>echoradar — voice activity & transcription pipeline</h3>
+          </div>
+          <p class="service-desc">A real-time voice pipeline: a Java/Spring Boot service streams live microphone audio over WebSockets to a Python FastAPI engine, which runs WebRTC VAD, spectral-gating noise reduction, and Whisper transcription — then streams text back.</p>
+          <div class="service-tags">
+            <span>Java</span><span>Spring Boot</span><span>WebSockets</span><span>Python</span><span>FastAPI</span><span>WebRTC VAD</span><span>faster-whisper</span>
+          </div>
+          <ul class="service-points">
+            <li>Buffer-and-flush silence detection with a configurable hangover window to capture natural pauses without cutting off speech.</li>
+            <li>Spectral-gating noise reduction applied before transcription to filter background hum and static.</li>
+            <li>int8-quantized Whisper inference for low-latency transcription on CPU.</li>
+          </ul>
+          <div class="service-footer">
+            <span class="repo-pending">repo: coming soon</span>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-head">
+            <span class="status-dot live"></span>
+            <h3>job-search-agent</h3>
+          </div>
+          <p class="service-desc">An AI-powered job search agent that scrapes listings, scores fit using the Claude API, and tracks results in SQLite — running on a schedule via GitHub Actions.</p>
+          <div class="service-tags">
+            <span>Python</span><span>Claude API</span><span>SQLite</span><span>GitHub Actions</span><span>jobspy</span>
+          </div>
+          <ul class="service-points">
+            <li>Extended with recruiter-post scraping for broader sourcing.</li>
+            <li>Cost-optimized prompts and model choice (Haiku) to run continuously within budget.</li>
+          </ul>
+          <div class="service-footer">
+            <a href="https://github.com/Vikram13579/job-search-agent" target="_blank" rel="noopener">github.com/Vikram13579/job-search-agent →</a>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-head">
+            <span class="status-dot live"></span>
+            <h3>finance dashboard — backend</h3>
+          </div>
+          <p class="service-desc">A Spring Boot backend for a personal finance dashboard, with JWT authentication and role-based access control.</p>
+          <div class="service-tags">
+            <span>Java</span><span>Spring Boot</span><span>JWT</span><span>Spring Security</span>
+          </div>
+          <div class="service-footer">
+            <span class="repo-pending">repo: link pending</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- STACK -->
+  <section class="section" id="stack">
+    <div class="section-inner">
+      <p class="eyebrow">// stack</p>
+      <h2>$ cat stack.json</h2>
+
+      <div class="stack-grid">
+        <div class="stack-group">
+          <h4>languages</h4>
+          <div class="chips"><span>Java</span><span>Python</span><span>C++</span><span>JavaScript</span><span>SQL</span></div>
+        </div>
+        <div class="stack-group">
+          <h4>backend</h4>
+          <div class="chips"><span>Spring Boot</span><span>Microservices</span><span>REST APIs</span><span>JWT / Spring Security</span><span>Multithreading</span></div>
+        </div>
+        <div class="stack-group">
+          <h4>data &amp; messaging</h4>
+          <div class="chips"><span>Oracle DB</span><span>PL/SQL</span><span>IBM MQ</span><span>Kafka</span></div>
+        </div>
+        <div class="stack-group">
+          <h4>devops &amp; tooling</h4>
+          <div class="chips"><span>Docker</span><span>Jenkins</span><span>GitLab CI/CD</span><span>SonarQube</span><span>Postman</span><span>WebLogic</span></div>
+        </div>
+        <div class="stack-group">
+          <h4>payments domain</h4>
+          <div class="chips"><span>NEFT</span><span>RTGS</span><span>IMPS</span><span>UPI / UPI Lite</span><span>Flexcube</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section section-tight" id="education">
+    <div class="section-inner">
+      <p class="eyebrow">// education</p>
+      <div class="edu-row">
+        <div>
+          <h3>NIT Raipur</h3>
+          <p class="edu-sub">B.E., Electronics &amp; Telecommunication Engineering — CGPA 8.66/10</p>
+        </div>
+        <span class="entry-date">2018 — 2022</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <div class="section-inner">
+      <p class="eyebrow">// contact</p>
+      <h2>$ ./reach_out.sh</h2>
+      <p class="section-sub">Open to SDE-2 backend roles. If you're hiring for systems that move money, let's talk.</p>
+
+      <div class="contact-grid">
+        <a class="contact-card" href="mailto:vikramadithya.jobs@gmail.com">
+          <span class="contact-label">email</span>
+          <span class="contact-value">vikramadithya.jobs@gmail.com</span>
+        </a>
+        <a class="contact-card" href="tel:+919381896742">
+          <span class="contact-label">phone</span>
+          <span class="contact-value">+91-9381896742</span>
+        </a>
+        <a class="contact-card" href="#" id="linkedinLink" target="_blank" rel="noopener">
+          <span class="contact-label">linkedin</span>
+          <span class="contact-value">view profile →</span>
+        </a>
+        <a class="contact-card" href="#" id="leetcodeLink" target="_blank" rel="noopener">
+          <span class="contact-label">leetcode</span>
+          <span class="contact-value">view profile →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <span>built &amp; deployed — status: <span class="footer-live">online ●</span></span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

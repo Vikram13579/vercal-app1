@@ -72,6 +72,7 @@ ul { list-style: none; }
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 20px;
 }
 
 .nav-logo {
@@ -94,6 +95,15 @@ ul { list-style: none; }
 }
 
 .nav-links a:hover { color: var(--text); }
+
+.nav-github {
+  display: flex;
+  align-items: center;
+  color: var(--text-muted);
+  transition: color 0.15s ease;
+}
+
+.nav-github:hover { color: var(--accent); }
 
 .nav-cta {
   font-family: var(--font-mono);

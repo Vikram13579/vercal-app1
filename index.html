@@ -23,6 +23,9 @@
       <a href="#stack">stack</a>
       <a href="#contact">contact</a>
     </div>
+    <a href="https://github.com/Vikram13579" class="nav-github" target="_blank" rel="noopener" aria-label="GitHub profile">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.73.083-.73 1.205.085 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.776.42-1.305.763-1.605-2.665-.303-5.466-1.332-5.466-5.93 0-1.31.468-2.38 1.235-3.22-.123-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.3 1.23A11.5 11.5 0 0 1 12 5.803c1.02.005 2.045.137 3.003.404 2.29-1.552 3.297-1.23 3.297-1.23.653 1.653.24 2.873.118 3.176.77.84 1.233 1.91 1.233 3.22 0 4.61-2.805 5.625-5.475 5.92.43.372.815 1.103.815 2.222 0 1.606-.015 2.896-.015 3.286 0 .32.217.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+    </a>
     <a href="#contact" class="nav-cta">$ contact --me</a>
   </div>
 </nav>
@@ -139,6 +142,25 @@
         <div class="service-card">
           <div class="service-head">
             <span class="status-dot live"></span>
+            <h3>rag-pdf-reader</h3>
+          </div>
+          <p class="service-desc">A lightweight, terminal-based RAG agent that ingests PDF documents, chunks and embeds them, and answers natural-language questions over their content — retrieval grounded, not hallucinated.</p>
+          <div class="service-tags">
+            <span>Python</span><span>PyMuPDF</span><span>ChromaDB</span><span>sentence-transformers</span><span>Claude API</span>
+          </div>
+          <ul class="service-points">
+            <li>PDF text extraction and chunking via PyMuPDF, with local sentence-transformer embeddings — no external embedding API dependency.</li>
+            <li>ChromaDB as the vector store for similarity search over document chunks.</li>
+            <li>Claude API used for the final grounded answer generation step over retrieved context.</li>
+          </ul>
+          <div class="service-footer">
+            <a href="https://github.com/Vikram13579/rag-pdf-reader" target="_blank" rel="noopener">github.com/Vikram13579/rag-pdf-reader →</a>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-head">
+            <span class="status-dot live"></span>
             <h3>job-search-agent</h3>
           </div>
           <p class="service-desc">An AI-powered job search agent that scrapes listings, scores fit using the Claude API, and tracks results in SQLite — running on a schedule via GitHub Actions.</p>
@@ -233,8 +255,12 @@
           <span class="contact-label">phone</span>
           <span class="contact-value">+91-9381896742</span>
         </a>
-        <a class="contact-card" href="#" id="linkedinLink" target="_blank" rel="noopener">
+        <a class="contact-card" href="https://www.linkedin.com/in/vikramadithya-kairevu-2a31b81b4/" target="_blank" rel="noopener">
           <span class="contact-label">linkedin</span>
+          <span class="contact-value">view profile →</span>
+        </a>
+        <a class="contact-card" href="https://github.com/Vikram13579" target="_blank" rel="noopener">
+          <span class="contact-label">github</span>
           <span class="contact-value">view profile →</span>
         </a>
         <a class="contact-card" href="#" id="leetcodeLink" target="_blank" rel="noopener">

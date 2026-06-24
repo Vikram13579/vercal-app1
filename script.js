@@ -73,13 +73,8 @@ function typeBoot() {
 document.addEventListener("DOMContentLoaded", typeBoot);
 
 // ===== Placeholder links =====
-// NOTE: Replace these with real profile URLs once available.
-const linkedinLink = document.getElementById("linkedinLink");
+// NOTE: Replace this with your real LeetCode profile URL once available.
 const leetcodeLink = document.getElementById("leetcodeLink");
-
-if (linkedinLink) {
-  linkedinLink.href = "https://www.linkedin.com/in/REPLACE_ME";
-}
 if (leetcodeLink) {
   leetcodeLink.href = "https://leetcode.com/REPLACE_ME";
 }

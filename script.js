@@ -76,5 +76,5 @@ document.addEventListener("DOMContentLoaded", typeBoot);
 // NOTE: Replace this with your real LeetCode profile URL once available.
 const leetcodeLink = document.getElementById("leetcodeLink");
 if (leetcodeLink) {
-  leetcodeLink.href = "https://leetcode.com/REPLACE_ME";
+  leetcodeLink.href = "https://leetcode.com/u/vikram13579/";
 }
